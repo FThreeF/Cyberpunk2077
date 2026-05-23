@@ -1,0 +1,20 @@
+.navBar {
+}
+
+.list {
+  display: flex;
+  gap: 20px;
+}
+
+.item {
+  cursor: pointer;
+  background-color: black;
+  padding: 10px 20px;
+}
+
+.text {
+  font-size: 22px;
+  color: white;
+  font-family: sans-serif;
+  user-select: none;
+}
